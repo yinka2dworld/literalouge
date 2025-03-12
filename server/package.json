@@ -4,11 +4,11 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-    "start": "node server",
-    "dev": "nodemon server"
+    "start": "node init && node server",
+    "dev": "node init && nodemon server"
   },
   "keywords": [],
-  "author": "الأوفوي",
+  "author": "\u0627\u0644\u0623\u0648\u0641\u0648\u064a",
   "license": "ISC",
   "type": "module",
   "dependencies": {
